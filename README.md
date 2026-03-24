@@ -1,5 +1,6 @@
 # gestor-pass
-https://gestorpass.netlify.app/ Mi propio Gestor de Contraseñas.
+https://gestorpass.netlify.app/ 
+
 🔐 GestorPass — Password Manager en el navegador
 
 He creado GestorPass, un gestor de contraseñas web como proyecto personal para aprender y demostrar conceptos de seguridad y desarrollo frontend.
